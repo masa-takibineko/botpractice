@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>FAQ Chat Bot</title>
+<style>
+body { font-family: sans-serif; padding: 20px; }
+#messages { border:1px solid #ddd; padding:10px; height:300px; overflow:auto; }
+.message { margin-bottom:10px; }
+.user { color: blue; }
+.bot { color: green; }
+</style>
+</head>
+
+<body>
+<h2>宿泊施設 FAQ チャット</h2>
+
+<div id="messages"></div>
+
+<input id="input" placeholder="質問を入力…" style="width:80%;">
+<button onclick="send()">送信</button>
+
+<script>
+function addMessage(text, who) {
+    const div = document.createElement("div");
+    div.className = "message " + who;
+    div.textContent = (who === "user" ? "あなた: " : "Bot: ") + text;
+    document.getElementById("messages").appendChild(div);
+    document.getElementById("messages").scrollTop = 999999;
+}
+
+async function send() {
+    const text = document.getElementById("input").value;
+    if (!text) return;
+    addMessage(text, "user");
+
+    const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text })
+    });
+    const data = await res.json();
+    addMessage(data.reply_text, "bot");
+}
+</script>
+
+</body>
+</html>

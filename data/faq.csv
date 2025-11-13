@@ -1,0 +1,4 @@
+property_id,lang,question,answer,tags,priority,active_flag
+P001,ja,子ども料金はありますか？,小学生は大人料金の70%、未就学児は添い寝無料です。,子ども,30,TRUE
+P001,ja,Wi-Fiは使えますか？,全館無料Wi-Fiをご利用いただけます。,設備,20,TRUE
+P001,ja,アメニティは何がありますか？,歯ブラシ・パジャマ・タオル・ドライヤーをご用意しています。,アメニティ,40,TRUE

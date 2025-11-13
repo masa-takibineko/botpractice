@@ -1,0 +1,3 @@
+res_template_key,lang,body
+static_answer_basic,ja,{title}\n{body}\n\n詳細：{policy_link_or_none}
+reservation_redirect,ja,在庫の確認・ご予約は以下からお願いします：\n{reservation_url}\nご不明点：{help_phone}（{help_hours}）

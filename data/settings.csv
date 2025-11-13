@@ -1,0 +1,3 @@
+property_id,lang,reservation_url,help_phone,help_hours,brand_name,faq_site_url
+P001,ja,https://example.com/reserve,03-1234-5678,9:00-18:00,サンプル宿,https://example.com/faq
+P001,en,https://example.com/reserve,+81-3-1234-5678,9:00-18:00,Sample Inn,https://example.com/faq

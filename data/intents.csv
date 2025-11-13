@@ -1,0 +1,10 @@
+intent_key,lang,title,answer_type,policy_type,fallback_to,res_template_key,priority,active_flag
+checkin_time,ja,チェックイン時間,policy_link,checkin,reservation_url,static_answer_basic,10,TRUE
+checkout_time,ja,チェックアウト時間,policy_link,checkout,reservation_url,static_answer_basic,15,TRUE
+cancel_policy,ja,キャンセルポリシー,policy_link,cancel,help_phone,static_answer_basic,20,TRUE
+parking,ja,駐車場,policy_link,parking,help_phone,static_answer_basic,30,TRUE
+pets,ja,ペット,policy_link,pets,help_phone,static_answer_basic,40,TRUE
+invoice,ja,領収書/インボイス,policy_link,invoice,help_phone,static_answer_basic,50,TRUE
+breakfast,ja,朝食,policy_link,breakfast,help_phone,static_answer_basic,60,TRUE
+access,ja,アクセス/送迎,policy_link,access,help_phone,static_answer_basic,70,TRUE
+reservation_redirect,ja,ご予約・空室確認,reservation_only,,reservation_url,reservation_redirect,90,TRUE
